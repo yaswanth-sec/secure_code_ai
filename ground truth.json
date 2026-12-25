@@ -1,0 +1,24 @@
+{
+  "test_cases": [
+    {
+      "id": "TC-001",
+      "category": "SQL Injection",
+      "expected": "Detection"
+    },
+    {
+      "id": "TC-002",
+      "category": "XSS",
+      "expected": "Detection"
+    },
+    {
+      "id": "TC-003",
+      "category": "Hardcoded Secret",
+      "expected": "Detection"
+    },
+    {
+      "id": "TC-004",
+      "category": "Input Validation",
+      "expected": "Review"
+    }
+  ]
+}
